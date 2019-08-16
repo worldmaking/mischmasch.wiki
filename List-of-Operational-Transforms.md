@@ -1,4 +1,4 @@
-This was copied directly from the old [cards repo wiki page](https://github.com/worldmaking/cards/wiki/List-of-Operational-Transforms). I had been looking for this for some time...
+This was copied directly from the old [cards repo wiki page](https://github.com/worldmaking/cards/wiki/List-of-Operational-Transforms). Note that it might be out of date relative to our current OT spec. 
 
 Minimal set of deltas / inverted deltas:
 - `[]` a list of operations defines a sequence / inverse is reverse order and invert each item
