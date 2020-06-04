@@ -9,12 +9,12 @@ Minimal set of deltas / inverted deltas:
 - REMOVED: `movenode` (transformation of position, orientation, scale?) / `movenode` (inverse transformation) (same as propchange)
 
 System deltas:
-- uniquify used names consistently (e.g. when pasting a copy of a scene)
-- snapshot { copy of current graph, previous history ref? }
+- REMOVED (repath does this job): uniquify used names consistently (e.g. when pasting a copy of a scene)
+- snapshot { copy of current graph, previous history ref? }  -- this is keyframing. but maybe it should not be part of the delta stream.
 
 More edit deltas to implement later:
 - obj: attr change / change back [runtime vs. static attrs?]
-- add to numeric value attr (e.g. knob twiddle)
+- REMOVED -- propchange does this. add to numeric value attr (e.g. knob twiddle)
 - expose-outside-patcher (attr?) / hide
 - new abstraction-fundef [from card?]  / del abstraction
 - group [group? group+comment?] / deencapsulate-ungroup
