@@ -10,7 +10,7 @@ Currently we have 4 websockets running (names relative to app.js):
 
 ## teapartyWebsocket 
 - port 8090
-- connect to teaparty on startup. receives updated list of pals, host, and host ip. 
+- app.js will connect to teaparty on startup. receives updated list of pals, host, and host ip. 
 - if first to connect, app.js is assigned host.
 
 #### Messages
