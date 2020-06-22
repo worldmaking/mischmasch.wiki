@@ -60,6 +60,20 @@ This document is organized according to the 4 websockets that are in use across 
 - port 8080
 - communicates with other local clients (i.e. VR, max client)
 
+```vrClientStatus``` sent from client.js to app.js
+```json
+{
+  "cmd": "vrClientStatus",
+  "data": "1"
+}
+
+```audioClientStatus``` sent from max client to app.js
+```json
+{
+  "cmd": "audioClientStatus",
+  "data": "1"
+}
+
 #### Messages
 
 
