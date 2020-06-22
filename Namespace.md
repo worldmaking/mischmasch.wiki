@@ -1,10 +1,11 @@
 ### document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd', what it's for, source and destination, etc. 
 
 Currently we have 4 websockets running (names relative to app.js): 
-teapartyWebsocket
-deltaWebsocket
-localWebsocket
-p2pWebsocket
+
+1. teapartyWebsocket
+2. deltaWebsocket
+3. localWebsocket
+4. p2pWebsocket
 
 
 ## teapartyWebsocket 
