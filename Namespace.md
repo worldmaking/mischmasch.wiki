@@ -14,6 +14,18 @@ p2pWebsocket
 
 #### Messages
 
+```newClient``` Sent from app.js to teaparty. 
+
+```json 
+{ 
+  "username": machineName,
+  "ip": publicIPAddress, 
+  "vr": <binary>,
+  "sound": <binary>,
+  "spectator": <binary>
+}
+```
+
 
 ## deltaWebsocket
 - port 8081
