@@ -48,6 +48,7 @@ Currently we have 4 websockets running (names relative to app.js):
 
 ## deltaWebsocket
 - port 8081
+- this connects to other pals over the internet
 - runs either as host or pal (determined by teaparty)
 - handles the got
 
