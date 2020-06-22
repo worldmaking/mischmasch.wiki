@@ -18,14 +18,32 @@ p2pWebsocket
 
 ```json 
 { 
-  "username": machineName,
-  "ip": publicIPAddress, 
-  "vr": <binary>,
-  "sound": <binary>,
-  "spectator": <binary>
+  "username": "machineName",
+  "ip": "publicIPAddress", 
+  "vr": 0,
+  "sound": 1,
+  "spectator": 0
 }
 ```
 
+```guestlist``` sent from teaparty to all app.js instances
+
+```json
+{
+  "pals": {
+    "michaelpalumbo": {
+      "username": "michaelpalumbo",
+      "ip": "...omitted...",
+      "vr": 1,
+      "sound": 1,
+      "spectator": 0
+    }
+  },
+  "headcount": 1,
+  "host": "michaelpalumbo"
+}
+
+```
 
 ## deltaWebsocket
 - port 8081
