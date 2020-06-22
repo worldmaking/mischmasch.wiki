@@ -1,5 +1,4 @@
-### document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd', what it's for, source and destination, etc. 
-
+Document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd', what it's for, source and destination, etc. Try to wrap it in a \`\`\` codeblock
 Currently we have 4 websockets running (names relative to app.js): 
 
 1. teapartyWebsocket
