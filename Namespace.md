@@ -11,6 +11,7 @@ This document is organized according to the 4 websockets that are in use across 
 
 ## teapartyWebsocket 
 - port 8090
+- teapartyWebsocket *server* runs on teaparty.js, the heroku cloud app. 
 - app.js will connect to teaparty on startup. receives updated list of pals, host, and host ip. 
 - if first to connect, app.js is assigned host.
 
