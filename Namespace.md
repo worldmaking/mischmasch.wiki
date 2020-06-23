@@ -1,4 +1,4 @@
-Document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd' (i.e. ```incomingDelta```), what it's for, source and destination, etc. Try to wrap it in a \`\`\` codeblock, i.e. 
+Document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd' (i.e. ```incomingDelta```), what it's for, source and destination, etc. Try to wrap it in a \`\`\` codeblock 
 
 
 This document is organized according to the 4 websockets that are in use across the entire mischmasch system. Listed below (names relative to app.js): 
