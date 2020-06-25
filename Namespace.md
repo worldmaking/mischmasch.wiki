@@ -80,3 +80,5 @@ This document is organized according to the 4 websockets that are in use across 
 
 ## p2pWebsocket
 (possibly not a websocket, also not yet a priority) p2p communication of non-edit data, i.e. controller/hmd data, across global system. 
+- runs on port 8082
+- written using the node Pkg 'coven'
