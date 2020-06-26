@@ -1,12 +1,14 @@
 Document all address patterns for messaging across the mischmasch/teaparty system. Under "messages", list the 'cmd' (i.e. ```incomingDelta```), what it's for, source and destination, etc. Try to wrap it in a \`\`\` codeblock 
 
 
-This document is organized according to the 4 websockets that are in use across the entire mischmasch system. Listed below (names relative to app.js): 
+This document is organized according to the websockets and data channels that are in use across the entire mischmasch system. Listed below are three websockets (names relative to app.js): 
 
-1. teapartyWebsocket
-2. deltaWebsocket
-3. localWebsocket
-4. p2pWebsocket
+1. ```teapartyWebsocket```
+2. ```deltaWebsocket```
+3. ```localWebsocket```
+
+A 4th connection is a webRTC datachannel. In app.js it is referred to as ```p2pSignalBroker```, in the clients it is referred to as ```p2pDataChannel```
+
 
 
 ## teapartyWebsocket 
