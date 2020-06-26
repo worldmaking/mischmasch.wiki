@@ -7,7 +7,7 @@ This document is organized according to the websockets and data channels that ar
 2. ```deltaWebsocket```
 3. ```localWebsocket```
 
-A 4th connection is a webRTC datachannel. In app.js it is referred to as ```p2pSignalBroker```, in the clients it is referred to as ```p2pDataChannel```
+A 4th connection is a webRTC datachannel. Its signalling server is found in app.js (in host mode only); whereas the clients are referred to as ```p2pSignalBroker```.
 
 
 
