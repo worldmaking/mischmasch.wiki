@@ -1,4 +1,4 @@
-Running app.js, teaparty.js, and host.js on just one machine:
+Running app.js, teaparty.js, and host.js on just one machine (run these scripts in the following order):
 
 ```shell
 node teaparty.js -l
