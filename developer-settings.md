@@ -3,7 +3,7 @@ Running app.js, teaparty.js, and host.js on just one machine:
 ```shell
 node teaparty.js -l
 
-node host.js -l
+node host.js
 
 node app.js -l
 ```
