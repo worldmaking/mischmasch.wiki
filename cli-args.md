@@ -3,7 +3,7 @@ set username for app.js instance. defaults to machine name.
 
 ```--name=<username>```
 
-set to local mode for offline development
+set to local mode for offline development. defaults to connect to cloud-based teaparty and host
 
 ```-l```
 
