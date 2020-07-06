@@ -3,7 +3,7 @@ set username for app.js instance. defaults to machine name.
 
 ```--name=<username>```
 
-set to local mode for offline development, see [https://github.com/worldmaking/mischmasch/wiki/developer-settings](developer settings). defaults to connect to cloud-based teaparty and host
+set to local mode for offline development, see [developer settings](https://github.com/worldmaking/mischmasch/wiki/developer-settings) . defaults to connect to cloud-based teaparty and host
 
 ```-l```
 
