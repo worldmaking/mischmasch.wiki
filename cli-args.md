@@ -8,4 +8,4 @@ set to local mode for offline development
 # client.js
 
 enable websocket. defaults to false
-```-ws```
+```-w```
