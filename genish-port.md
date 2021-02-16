@@ -22,3 +22,6 @@ Questions/Challenges:
 Later:
 - Spatializing audio: when we move to Node we could re-use oculus code; in web use webaudio. 
 
+
+Genish notes:
+- History: look at ssd(), see "one delay line" example in http://www.charlie-roberts.com/genish/playground/
