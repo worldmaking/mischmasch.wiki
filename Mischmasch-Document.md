@@ -1,13 +1,8 @@
 this document is maintained by automerge, and represents the state of the mischmasch graph in both XR and genish. Each parent key is the object's uuid, and it contains data pertaining to:
 
-### meta
 - uuid
-
-### vr 
 - position
 - orientation
-
-### genish
 - op
 - - op outlet(s) & cable connections
 - - op inlet(s)
@@ -15,10 +10,77 @@ this document is maintained by automerge, and represents the state of the mischm
 Example:
 
 ```javascript
-doc = {
-        xyz: {
-                uuid: “xyz”,
-                op: “phasor"
-        }
+{
+  "3e303eed-e710-4c64-8d8f-46dc594040e2": {
+      "inputs": [
+          {
+              "name": "value1"
+          },
+          {
+              "name": "value2"
+          }
+      ],
+      "op": "lte",
+      "outputs": [
+          {
+              "connections": {},
+              "name": "out1"
+          }
+      ],
+      "position": {
+          "x": -5.698103439877908,
+          "y": 2.2188259354182556,
+          "z": -8.50552286058356
+      },
+      "uuid": "3e303eed-e710-4c64-8d8f-46dc594040e2"
+  },
+  "e9c499cf-3317-430c-9dae-1b19c2955936": {
+      "inputs": [
+          {
+              "name": "value1"
+          },
+          {
+              "name": "value2"
+          }
+      ],
+      "op": "ltp",
+      "outputs": [
+          {
+              "connections": {},
+              "name": "out1"
+          }
+      ],
+      "position": {
+          "x": -3.0127538727151286,
+          "y": 2.580167080381594,
+          "z": -9.916341090730107
+      },
+      "uuid": "e9c499cf-3317-430c-9dae-1b19c2955936"
+  },
+  "10fca9c6-fd07-4381-92bd-a5ba497b12e3": {
+      "inputs": [
+          {
+              "name": "value1"
+          },
+          {
+              "name": "value2"
+          }
+      ],
+      "op": "sub",
+      "outputs": [
+          {
+              "connections": {
+                  "lte_3e303eed-e710-4c64-8d8f-46dc594040e2_value2": "cable"
+              },
+              "name": "difference"
+          }
+      ],
+      "position": {
+          "x": -1.9724981113852333,
+          "y": -0.1389295058942288,
+          "z": -9.825018093220308
+      },
+      "uuid": "10fca9c6-fd07-4381-92bd-a5ba497b12e3"
+  }
 }
 ```
