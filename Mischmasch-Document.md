@@ -70,7 +70,9 @@ Example:
       "outputs": [
           {
               "connections": {
-                  "lte_3e303eed-e710-4c64-8d8f-46dc594040e2_value2": "cable"
+                  "lte_3e303eed-e710-4c64-8d8f-46dc594040e2: {
+                         "value2": "cable"
+                   }
               },
               "name": "difference"
           }
