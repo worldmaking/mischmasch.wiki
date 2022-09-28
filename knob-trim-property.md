@@ -29,7 +29,7 @@ in the case of the subtract op
                     1
                 ],
                 "kind": "knob",
-                "trim": "add" // <<<<< right here
+                "trim": "add" <<<<< right here
             }
         },
         "outputs": {
