@@ -1,0 +1,1 @@
+freq knobs have a range of -10v to +10v. Default value is 3, which equals 130.8Hz. negative values produce frequencies 32 Hz and lower (LFOs). each octave is a C note. 
